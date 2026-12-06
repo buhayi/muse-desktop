@@ -4,9 +4,7 @@
 
 ## 使用
 
-1. 在 Windows 10/11（64 位、x64）上，将 `muse-desktop-win-x64.zip` **全部解压**到一个文件夹。
-2. 双击 `muse-desktop.exe`。不需要安装这个客户端或使用管理员权限。
-3. 启动后会自动打开 Muse 官网。未登录时直接显示官网的登录界面；已登录时继续使用客户端保存的会话，不会继承默认浏览器的登录状态。
+解压完点exe启动
 
 运行需要联网、.NET Framework 4.8（或 4.8.1）和 [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。应用无数字签名，仅使用可信来源提供的版本。
 
@@ -35,12 +33,6 @@
 ```
 
 可执行文件输出到 `src\MuseDesktop\bin\Release\muse-desktop.exe`，ZIP 输出到 `dist\muse-desktop-win-x64.zip`。应用图标可通过 `scripts\New-AppIcon.ps1` 重新生成。
-
-## 源码包
-
-运行 `.\scripts\Pack-Source.ps1` 可生成单独的 `dist\muse-desktop-source.zip`。它只打包源码、图标、项目配置、说明和脚本，不包含编译产物、账号列表、登录 Cookie 或 WebView2 用户数据。解压后可按上文构建。
-
-源码包不会改变已安装客户端的数据。新用户首次运行时没有已有的登录会话；在已经使用过客户端的电脑上，普通版仍会读取该 Windows 用户自己的本地会话。不要把运行生成的账号或 WebView2 数据目录提交到公开仓库。
 
 ## 许可证
 
